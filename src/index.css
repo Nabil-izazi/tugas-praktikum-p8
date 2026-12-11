@@ -1,0 +1,54 @@
+:root {
+  --bg-canvas: #141416;
+  --bg-surface: #1E1E22;
+  --bg-elevated: #2A2A2F;
+  --bg-hover: #323238;
+  --bg-completed: #18181B;
+  --accent-green: #C8FF73;
+  --accent-green-hover: #D6FF96;
+  --accent-violet: #8494FF;
+  --accent-violet-hover: #9AA7FF;
+  --text-primary: #F5F5F7;
+  --text-secondary: #9A9AA2;
+  --text-muted: #6E6E77;
+  --text-on-accent: #141416;
+  --border-subtle: rgba(255, 255, 255, 0.08);
+  --border-dashed: rgba(255, 255, 255, 0.14);
+  --danger: #FF6B7A;
+  --font-sans: 'Bricolage Grotesque', system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+  color-scheme: dark;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg-canvas);
+  background-image: radial-gradient(rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+  background-size: 24px 24px;
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  min-height: 100vh;
+  min-height: 100dvh;
+  line-height: 1.5;
+  -webkit-tap-highlight-color: transparent;
+}
+
+#root {
+  min-height: 100vh;
+  min-height: 100dvh;
+}
+
+button,
+input {
+  font-family: inherit;
+}
